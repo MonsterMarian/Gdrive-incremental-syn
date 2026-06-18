@@ -92,4 +92,4 @@ If this script saved you time, solved a pain point, or inspired you, **please dr
 
 ## License
 
-MIT – viz [LICENSE](LICENSE) (TBD)
+MIT
