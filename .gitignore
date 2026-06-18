@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Google API private credentials and tokens
+credentials.json
+token.json
+
+# Local test folders and markdown guides
+test_local/
+navod_jak_psat_readme-v2.md
+navod_readme_vylepseny.md
+usage_guide.md
